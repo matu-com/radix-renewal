@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="RADIX・CG株式会社｜オフィスの未来を、人とITで支え抜く。創業50年超のIT総合パートナー。">
+<title>RADIX・CG株式会社 ｜ オフィスの未来を、人とITで支え抜く。</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" rel="stylesheet">
+<style>
+  :root { --primary:#001e40; --secondary:#0062a2; --ice:#E6F2F5; --alt:#F8FAFB; }
+  body { font-family: 'Noto Sans JP', sans-serif; color:#1b1c1c; background:#fbf9f8; }
+  .display { font-family: 'Hanken Grotesk', 'Noto Sans JP', sans-serif; }
+  .hero-grad { background: linear-gradient(90deg, rgba(0,30,64,0.85) 0%, rgba(0,30,64,0.55) 55%, rgba(0,30,64,0.15) 100%); }
+  .overlap { margin-top:-72px; }
+  .fade-in { opacity:0; transform:translateY(24px); transition: all .7s ease; }
+  .fade-in.in { opacity:1; transform:translateY(0); }
+  .nav-link { position:relative; }
+  .nav-link::after { content:""; position:absolute; left:0; right:0; bottom:-6px; height:2px; background:#0062a2; transform:scaleX(0); transform-origin:left; transition:transform .25s; }
+  .nav-link:hover::after { transform:scaleX(1); }
+  details[open] summary .chev { transform:rotate(180deg); }
+  .chev { transition:transform .2s; }
+</style>
+</head>
+<body>
+
+<!-- ============== Header ============== -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12 flex items-center justify-between h-16 lg:h-20">
+    <a href="#" class="flex items-baseline gap-2">
+      <span class="display text-2xl lg:text-3xl font-extrabold tracking-tight" style="color:var(--primary)">RADIX</span>
+      <span class="text-xs lg:text-sm font-bold" style="color:var(--secondary)">・CG</span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-bold text-slate-700">
+      <a class="nav-link" href="#shortcuts">ショートカット</a>
+      <a class="nav-link" href="/products/">製品・サービス</a>
+      <a class="nav-link" href="/support/">サポート</a>
+      <a class="nav-link" href="/corporate/">会社情報</a>
+      <a class="nav-link" href="/recruit/index.html">採用情報</a>
+      <a class="nav-link" href="/english/" class="text-slate-500">ENGLISH</a>
+    </nav>
+
+    <div class="hidden md:flex items-center gap-2">
+      <a href="/support/remote.html" class="inline-flex items-center gap-1 px-4 py-2 text-sm font-bold border border-[color:var(--secondary)] text-[color:var(--secondary)] hover:bg-[color:var(--secondary)] hover:text-white transition">
+        <span class="material-symbols-outlined text-base">support_agent</span>リモートサポート
+      </a>
+      <a href="/contact.html" class="inline-flex items-center gap-1 px-4 py-2 text-sm font-bold text-white" style="background:var(--primary)">
+        <span class="material-symbols-outlined text-base">mail</span>お問い合わせ
+      </a>
+    </div>
+
+    <button id="menuBtn" class="lg:hidden p-2" aria-label="メニュー">
+      <span class="material-symbols-outlined text-3xl" style="color:var(--primary)">menu</span>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+    <div class="px-5 py-4 space-y-1 text-sm font-bold text-slate-700">
+      <a class="block py-3 border-b" href="#shortcuts">ショートカット</a>
+      <a class="block py-3 border-b" href="/products/">製品・サービス</a>
+      <a class="block py-3 border-b" href="/support/">サポート</a>
+      <a class="block py-3 border-b" href="/corporate/">会社情報</a>
+      <a class="block py-3 border-b" href="/recruit/index.html">採用情報</a>
+      <a class="block py-3 border-b text-slate-500" href="/english/">ENGLISH</a>
+      <div class="pt-3 grid grid-cols-2 gap-2">
+        <a href="/support/remote.html" class="px-3 py-3 text-center text-xs border border-[color:var(--secondary)] text-[color:var(--secondary)]">リモートサポート</a>
+        <a href="/contact.html" class="px-3 py-3 text-center text-xs text-white" style="background:var(--primary)">お問い合わせ</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============== Hero ============== -->
+<section class="relative h-[72vh] min-h-[520px] w-full overflow-hidden">
+  <div class="absolute inset-0">
+    <!-- 画像差し替え用プレースホルダー -->
+    <div class="w-full h-full" style="background:
+      linear-gradient(135deg, #001e40 0%, #003366 50%, #0062a2 100%);
+      background-size:cover; background-position:center;"></div>
+    <div class="absolute inset-0 hero-grad"></div>
+    <!-- 装飾ドット -->
+    <svg class="absolute inset-0 w-full h-full opacity-10" xmlns="http://www.w3.org/2000/svg">
+      <defs><pattern id="dot" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff"/></pattern></defs>
+      <rect width="100%" height="100%" fill="url(#dot)"/>
+    </svg>
+  </div>
+
+  <div class="relative z-10 max-w-[1280px] mx-auto px-5 lg:px-12 h-full flex items-center">
+    <div class="max-w-2xl text-white">
+      <span class="inline-block px-3 py-1 mb-5 text-xs font-bold tracking-widest bg-white/15 backdrop-blur border border-white/30">SINCE 1972 / IT TOTAL PARTNER</span>
+      <h1 class="display text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">
+        オフィスの未来を、<br class="hidden md:block">人とITで支え抜く。
+      </h1>
+      <p class="text-base md:text-lg leading-relaxed mb-8 text-white/90 max-w-xl">
+        RADIX・CG株式会社は、創業以来50年以上にわたり、企業のIT環境とオフィスの「いま」と「これから」を支える総合パートナーです。最新のテクノロジーと、人の手触りのある伴走で、お客様のビジネスを継続的に進化させます。
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a href="/corporate/" class="inline-flex items-center gap-2 px-6 py-3 font-bold text-white" style="background:var(--secondary)">
+          会社情報を見る <span class="material-symbols-outlined text-base">arrow_forward</span>
+        </a>
+        <a href="/support/" class="inline-flex items-center gap-2 px-6 py-3 font-bold bg-white text-[color:var(--primary)]">
+          保守・サポート <span class="material-symbols-outlined text-base">support_agent</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Shortcuts (overlap) ============== -->
+<section id="shortcuts" class="relative max-w-[1280px] mx-auto px-5 lg:px-12 mb-16 lg:mb-24">
+  <div class="overlap bg-white shadow-2xl p-5 lg:p-8 relative z-20">
+    <div class="flex items-end justify-between mb-5">
+      <div>
+        <p class="text-xs font-bold tracking-widest text-[color:var(--secondary)]">QUICK ACCESS</p>
+        <h2 class="display text-xl lg:text-2xl font-extrabold" style="color:var(--primary)">お客様専用ショートカット</h2>
+      </div>
+      <span class="hidden md:block text-xs text-slate-500">取引先・既存のお客様向け</span>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 lg:gap-4">
+      <a href="/regist/dedicated.html" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">verified_user</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">お取引先様<br>専用ページ</span>
+      </a>
+      <a href="/support/remote.html" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">support_agent</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">リモート<br>サポート</span>
+      </a>
+      <a href="/tps.html" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">description</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">コピー機<br>用紙注文</span>
+      </a>
+      <a href="/askul/" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">shopping_cart</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">アスクル<br>経費削減</span>
+      </a>
+      <a href="https://senmon.radix.ad.jp/" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">forum</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">専門家<br>ウェブ相談</span>
+      </a>
+      <a href="https://www.ntps-shop.com/shop/itsudemo-shop/" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">store</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">いつでも<br>ショップ</span>
+      </a>
+      <a href="http://www.bforth.com/" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">storefront</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">BFORTH<br>事務用品</span>
+      </a>
+      <a href="/corporate/" class="group flex flex-col items-center text-center p-4 lg:p-5 border border-slate-200 hover:border-[color:var(--secondary)] hover:bg-[color:var(--ice)] transition">
+        <span class="material-symbols-outlined text-3xl mb-2" style="color:var(--secondary)">apartment</span>
+        <span class="text-xs lg:text-sm font-bold leading-tight">会社概要<br>＆実績</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Trust / Why RADIX ============== -->
+<section class="py-16 lg:py-24 fade-in" style="background:var(--alt)">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12">
+    <div class="text-center mb-12">
+      <p class="text-xs font-bold tracking-widest text-[color:var(--secondary)]">WHY RADIX</p>
+      <h2 class="display text-3xl lg:text-4xl font-extrabold mt-2" style="color:var(--primary)">選ばれ続ける、3つの理由</h2>
+      <p class="text-slate-600 mt-3 max-w-2xl mx-auto">創業50年以上、首都圏を中心に多数のお客様の「困った」に寄り添ってきました。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <article class="bg-white p-7 border-t-4 shadow-sm" style="border-color:var(--secondary)">
+        <span class="material-symbols-outlined text-5xl mb-3" style="color:var(--secondary)">history_edu</span>
+        <h3 class="display text-xl font-extrabold mb-2" style="color:var(--primary)">50年以上の実績と継続力</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">創業以来、半世紀以上にわたり首都圏の企業様のIT・オフィス環境を支援。長期にわたる取引が、私たちの最大の信頼の証です。</p>
+      </article>
+      <article class="bg-white p-7 border-t-4 shadow-sm" style="border-color:var(--secondary)">
+        <span class="material-symbols-outlined text-5xl mb-3" style="color:var(--secondary)">handshake</span>
+        <h3 class="display text-xl font-extrabold mb-2" style="color:var(--primary)">ワンストップの伴走力</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">OA機器・ネットワーク・ソフトウェア・Web・保守までを一気通貫でサポート。お客様の窓口を一本化し、迅速に解決します。</p>
+      </article>
+      <article class="bg-white p-7 border-t-4 shadow-sm" style="border-color:var(--secondary)">
+        <span class="material-symbols-outlined text-5xl mb-3" style="color:var(--secondary)">verified</span>
+        <h3 class="display text-xl font-extrabold mb-2" style="color:var(--primary)">第三者認定による信頼性</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">DX認定・プライバシーマーク・健康経営優良法人など、第三者機関の認定を取得。法令遵守と情報管理を徹底しています。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Services overview ============== -->
+<section class="py-16 lg:py-24 fade-in">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+      <div>
+        <p class="text-xs font-bold tracking-widest text-[color:var(--secondary)]">SERVICES</p>
+        <h2 class="display text-3xl lg:text-4xl font-extrabold mt-2" style="color:var(--primary)">事業領域</h2>
+        <p class="text-slate-600 mt-3">オフィスの基盤から、業務の効率化、Webまで。幅広くカバーします。</p>
+      </div>
+      <a href="/products/" class="inline-flex items-center gap-1 text-sm font-bold text-[color:var(--secondary)] hover:underline">事業一覧を見る <span class="material-symbols-outlined text-base">chevron_right</span></a>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
+      <a href="/products/oa.html" class="group block p-6 border border-slate-200 hover:shadow-lg transition bg-white">
+        <span class="material-symbols-outlined text-4xl" style="color:var(--secondary)">print</span>
+        <h3 class="font-bold mt-3 text-lg" style="color:var(--primary)">OA機器</h3>
+        <p class="text-xs lg:text-sm text-slate-600 mt-2">複合機・PC等オフィス機器の選定・導入</p>
+      </a>
+      <a href="/products/nw.html" class="group block p-6 border border-slate-200 hover:shadow-lg transition bg-white">
+        <span class="material-symbols-outlined text-4xl" style="color:var(--secondary)">lan</span>
+        <h3 class="font-bold mt-3 text-lg" style="color:var(--primary)">ネットワーク</h3>
+        <p class="text-xs lg:text-sm text-slate-600 mt-2">社内LAN・クラウド・セキュリティの構築</p>
+      </a>
+      <a href="/products/soft.html" class="group block p-6 border border-slate-200 hover:shadow-lg transition bg-white">
+        <span class="material-symbols-outlined text-4xl" style="color:var(--secondary)">apps</span>
+        <h3 class="font-bold mt-3 text-lg" style="color:var(--primary)">ソフトウェア</h3>
+        <p class="text-xs lg:text-sm text-slate-600 mt-2">業務効率化ツールの導入支援</p>
+      </a>
+      <a href="/products/web.html" class="group block p-6 border border-slate-200 hover:shadow-lg transition bg-white">
+        <span class="material-symbols-outlined text-4xl" style="color:var(--secondary)">language</span>
+        <h3 class="font-bold mt-3 text-lg" style="color:var(--primary)">Web制作</h3>
+        <p class="text-xs lg:text-sm text-slate-600 mt-2">企業サイト・ランディングページの企画開発</p>
+      </a>
+      <a href="/products/maintenance.html" class="group block p-6 border border-slate-200 hover:shadow-lg transition bg-white">
+        <span class="material-symbols-outlined text-4xl" style="color:var(--secondary)">build</span>
+        <h3 class="font-bold mt-3 text-lg" style="color:var(--primary)">保守・メンテナンス</h3>
+        <p class="text-xs lg:text-sm text-slate-600 mt-2">継続的な運用保守と障害対応</p>
+      </a>
+      <a href="/products/other.html" class="group block p-6 border border-slate-200 hover:shadow-lg transition bg-white">
+        <span class="material-symbols-outlined text-4xl" style="color:var(--secondary)">category</span>
+        <h3 class="font-bold mt-3 text-lg" style="color:var(--primary)">その他事業</h3>
+        <p class="text-xs lg:text-sm text-slate-600 mt-2">DX推進・新規ソリューション提案</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Support CTA (目的②) ============== -->
+<section class="py-16 lg:py-20 fade-in text-white" style="background:linear-gradient(135deg,#001e40 0%,#003366 100%)">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12 grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-xs font-bold tracking-widest text-[color:var(--ice)]">CUSTOMER SUPPORT</p>
+      <h2 class="display text-3xl lg:text-4xl font-extrabold mt-2">保守のご相談・受付窓口</h2>
+      <p class="mt-4 text-white/85 leading-relaxed">機器トラブル・ネットワーク障害・運用に関するご相談は、専用窓口で迅速に対応いたします。既存のお客様はリモートサポート、初めての方はお問い合わせフォームをご利用ください。</p>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-4">
+      <a href="/support/remote.html" class="block p-6 bg-white/10 hover:bg-white/20 backdrop-blur border border-white/30 transition">
+        <span class="material-symbols-outlined text-4xl">support_agent</span>
+        <h3 class="font-bold text-lg mt-2">リモートサポート</h3>
+        <p class="text-xs text-white/80 mt-1">既存のお客様向け遠隔操作支援</p>
+      </a>
+      <a href="/support/acceptance_form/contact.html" class="block p-6 bg-white/10 hover:bg-white/20 backdrop-blur border border-white/30 transition">
+        <span class="material-symbols-outlined text-4xl">assignment</span>
+        <h3 class="font-bold text-lg mt-2">サポート受付フォーム</h3>
+        <p class="text-xs text-white/80 mt-1">Webから24時間受付</p>
+      </a>
+      <a href="/support/reservation_tel.html" class="block p-6 bg-white/10 hover:bg-white/20 backdrop-blur border border-white/30 transition">
+        <span class="material-symbols-outlined text-4xl">call</span>
+        <h3 class="font-bold text-lg mt-2">電話予約</h3>
+        <p class="text-xs text-white/80 mt-1">折返し対応のご予約</p>
+      </a>
+      <a href="/contact.html" class="block p-6 bg-[color:var(--secondary)] hover:brightness-110 transition">
+        <span class="material-symbols-outlined text-4xl">mail</span>
+        <h3 class="font-bold text-lg mt-2">お問い合わせ</h3>
+        <p class="text-xs text-white/85 mt-1">新規ご相談はこちら</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== News (PHPループで差し替え) ============== -->
+<section class="py-16 lg:py-24 fade-in" style="background:var(--alt)">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12">
+    <div class="flex justify-between items-end mb-10">
+      <div>
+        <p class="text-xs font-bold tracking-widest text-[color:var(--secondary)]">NEWS</p>
+        <h2 class="display text-3xl lg:text-4xl font-extrabold mt-2" style="color:var(--primary)">お知らせ</h2>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="/topics/rss" class="text-xs text-slate-500 hover:underline">RSS</a>
+        <a href="/topics/" class="inline-flex items-center text-sm font-bold text-[color:var(--secondary)] hover:underline">一覧を見る <span class="material-symbols-outlined text-base">chevron_right</span></a>
+      </div>
+    </div>
+
+    <!-- ▼ 本番では index.php の PHPループで自動生成（モックではダミー3件） -->
+    <div class="space-y-3">
+      <a href="#" class="flex flex-col md:flex-row md:items-center gap-3 md:gap-6 bg-white p-5 border-l-4 hover:shadow-md transition" style="border-color:var(--secondary)">
+        <span class="text-xs font-bold text-slate-500 whitespace-nowrap">2026.05.20</span>
+        <span class="inline-block px-3 py-1 text-xs font-bold bg-[color:var(--ice)]" style="color:var(--primary)">お知らせ</span>
+        <span class="text-sm md:text-base">[ダミー] ホームページをリニューアルいたしました</span>
+      </a>
+      <a href="#" class="flex flex-col md:flex-row md:items-center gap-3 md:gap-6 bg-white p-5 border-l-4 hover:shadow-md transition" style="border-color:var(--secondary)">
+        <span class="text-xs font-bold text-slate-500 whitespace-nowrap">2026.04.01</span>
+        <span class="inline-block px-3 py-1 text-xs font-bold bg-[color:var(--ice)]" style="color:var(--primary)">会社情報</span>
+        <span class="text-sm md:text-base">[ダミー] 新年度の営業について</span>
+      </a>
+      <a href="#" class="flex flex-col md:flex-row md:items-center gap-3 md:gap-6 bg-white p-5 border-l-4 hover:shadow-md transition" style="border-color:var(--secondary)">
+        <span class="text-xs font-bold text-slate-500 whitespace-nowrap">2026.03.15</span>
+        <span class="inline-block px-3 py-1 text-xs font-bold bg-[color:var(--ice)]" style="color:var(--primary)">サービス</span>
+        <span class="text-sm md:text-base">[ダミー] DX認定制度の更新を実施しました</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Certifications & Group ============== -->
+<section class="py-16 lg:py-24 fade-in">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12">
+    <div class="grid lg:grid-cols-2 gap-12">
+      <div>
+        <p class="text-xs font-bold tracking-widest text-[color:var(--secondary)]">CERTIFICATIONS</p>
+        <h2 class="display text-3xl font-extrabold mt-2 mb-6" style="color:var(--primary)">取得認定</h2>
+        <p class="text-sm text-slate-600 mb-6">第三者機関による認定取得を通じて、企業としての信頼性・情報管理体制を担保しています。</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="border border-slate-200 p-4 text-center">
+            <span class="material-symbols-outlined text-3xl" style="color:var(--secondary)">workspace_premium</span>
+            <p class="text-xs font-bold mt-2" style="color:var(--primary)">DX認定事業者</p>
+          </div>
+          <div class="border border-slate-200 p-4 text-center">
+            <span class="material-symbols-outlined text-3xl" style="color:var(--secondary)">shield_lock</span>
+            <p class="text-xs font-bold mt-2" style="color:var(--primary)">プライバシーマーク</p>
+          </div>
+          <div class="border border-slate-200 p-4 text-center">
+            <span class="material-symbols-outlined text-3xl" style="color:var(--secondary)">favorite</span>
+            <p class="text-xs font-bold mt-2" style="color:var(--primary)">健康経営優良法人</p>
+          </div>
+          <div class="border border-slate-200 p-4 text-center">
+            <span class="material-symbols-outlined text-3xl" style="color:var(--secondary)">security</span>
+            <p class="text-xs font-bold mt-2" style="color:var(--primary)">セキュリティアクション</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-xs font-bold tracking-widest text-[color:var(--secondary)]">GROUP</p>
+        <h2 class="display text-3xl font-extrabold mt-2 mb-6" style="color:var(--primary)">グループ企業</h2>
+        <p class="text-sm text-slate-600 mb-6">事業分野ごとの専門会社と連携し、お客様の幅広いニーズにお応えします。</p>
+        <div class="space-y-3">
+          <a href="/corporate/group.html" class="flex items-center justify-between p-4 border border-slate-200 hover:bg-slate-50">
+            <span class="font-bold" style="color:var(--primary)">ラディックス・コミュニケーションズ</span>
+            <span class="material-symbols-outlined text-slate-400">chevron_right</span>
+          </a>
+          <a href="/corporate/group.html" class="flex items-center justify-between p-4 border border-slate-200 hover:bg-slate-50">
+            <span class="font-bold" style="color:var(--primary)">ステラ光（再生エネルギー事業）</span>
+            <span class="material-symbols-outlined text-slate-400">chevron_right</span>
+          </a>
+          <a href="/corporate/group.html" class="flex items-center justify-between p-4 border border-slate-200 hover:bg-slate-50">
+            <span class="font-bold" style="color:var(--primary)">グループ会社一覧</span>
+            <span class="material-symbols-outlined text-slate-400">chevron_right</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Recruit CTA ============== -->
+<section class="py-20 fade-in text-center text-white" style="background:var(--primary)">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12">
+    <p class="text-xs font-bold tracking-widest text-[color:var(--ice)]">RECRUIT</p>
+    <h2 class="display text-3xl lg:text-5xl font-extrabold mt-3 mb-4">共に未来を創る仲間を募集しています</h2>
+    <p class="text-white/85 mb-8 max-w-xl mx-auto">RADIX・CGでは、お客様と長く伴走できる仲間を歓迎しています。</p>
+    <a href="/recruit/index.html" class="inline-flex items-center gap-2 px-8 py-4 font-bold text-[color:var(--primary)] bg-white hover:bg-[color:var(--ice)] transition">
+      採用サイトを見る <span class="material-symbols-outlined">arrow_forward</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============== Footer ============== -->
+<footer class="text-white" style="background:#00132a">
+  <div class="max-w-[1280px] mx-auto px-5 lg:px-12 py-14">
+    <div class="grid md:grid-cols-4 gap-10 mb-10">
+      <div class="md:col-span-1">
+        <div class="display text-2xl font-extrabold mb-3">RADIX・CG</div>
+        <p class="text-sm text-white/70 leading-relaxed">
+          〒102-0072<br>
+          東京都千代田区飯田橋1-5-10<br>
+          教職員共済会館ビル
+        </p>
+      </div>
+      <div>
+        <p class="text-xs font-bold tracking-widest text-white/50 mb-3">SITE MAP</p>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/products/" class="text-white/80 hover:text-white">製品・サービス</a></li>
+          <li><a href="/support/" class="text-white/80 hover:text-white">サポート</a></li>
+          <li><a href="/corporate/" class="text-white/80 hover:text-white">会社情報</a></li>
+          <li><a href="/recruit/index.html" class="text-white/80 hover:text-white">採用情報</a></li>
+          <li><a href="/contact.html" class="text-white/80 hover:text-white">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-xs font-bold tracking-widest text-white/50 mb-3">QUICK LINKS</p>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/regist/dedicated.html" class="text-white/80 hover:text-white">お取引先様専用</a></li>
+          <li><a href="/support/remote.html" class="text-white/80 hover:text-white">リモートサポート</a></li>
+          <li><a href="/tps.html" class="text-white/80 hover:text-white">コピー機用紙注文</a></li>
+          <li><a href="/askul/" class="text-white/80 hover:text-white">アスクル</a></li>
+          <li><a href="https://senmon.radix.ad.jp/" class="text-white/80 hover:text-white">専門家ウェブ相談</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-xs font-bold tracking-widest text-white/50 mb-3">POLICY</p>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/privacy.html" class="text-white/80 hover:text-white">プライバシーポリシー</a></li>
+          <li><a href="/security.html" class="text-white/80 hover:text-white">情報セキュリティポリシー</a></li>
+          <li><a href="/sp-privacy-policy.html" class="text-white/80 hover:text-white">特定個人情報保護方針</a></li>
+          <li><a href="/individual.html" class="text-white/80 hover:text-white">個人情報の取扱い</a></li>
+          <li><a href="/copyright.html" class="text-white/80 hover:text-white">著作権</a></li>
+          <li><a href="/antiquities.html" class="text-white/80 hover:text-white">古物営業法表記</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between gap-3 text-xs text-white/60">
+      <p>© <span id="yr"></span> RADIX・CG株式会社. All Rights Reserved.</p>
+      <p>本ページはリニューアル案モックアップです（実画像・実データ未差し替え）。</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // モバイルメニュー
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+  // フェードイン
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => e.isIntersecting && e.target.classList.add('in'));
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => io.observe(el));
+
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
